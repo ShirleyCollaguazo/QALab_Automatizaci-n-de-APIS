@@ -8,6 +8,7 @@ import org.junit.runner.RunWith;
 @CucumberOptions(
         plugin = {"pretty"},
         features = "classpath:features",
+        //glue = "com.nttdata.glue",
         tags = "@TestEjecucion"   //  ==> Definir el @tag  a ejecutar
 )
 public class CucumberTestSuite {
